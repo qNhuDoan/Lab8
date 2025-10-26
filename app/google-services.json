@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "701485075923",
+    "project_id": "connectlab7-17cb2",
+    "storage_bucket": "connectlab7-17cb2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:701485075923:android:efa2fcdc386e1568fdb326",
+        "android_client_info": {
+          "package_name": "com.example.firestorelab7"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpGefb5YW2RElhbKNdrd__KhWhcGgQRGQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
